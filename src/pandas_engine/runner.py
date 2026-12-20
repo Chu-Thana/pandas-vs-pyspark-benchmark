@@ -36,6 +36,10 @@ def run_pandas_pipeline(
         encoding="utf-8-sig",
         low_memory=False,
         nrows=max_rows,
+        dtype={
+            "Purchase Order": object,
+            "Fund Category Code": object,
+        },
     )
 
     with output_file.open("w", encoding="utf-8", newline="") as output:

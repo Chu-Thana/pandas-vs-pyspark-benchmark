@@ -46,3 +46,5 @@ Thumbs.db
 # ==================================
 results/tmp/
 *.log
+# Local backup files
+*.bak

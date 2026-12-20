@@ -1,0 +1,7 @@
+rows,round,engine,elapsed_seconds,rows_per_second
+100000,1,pandas,8.914,11218.32
+100000,1,pyspark,21.459,4660.16
+100000,2,pyspark,21.939,4558.05
+100000,2,pandas,8.541,11708.07
+100000,3,pandas,8.505,11757.53
+100000,3,pyspark,21.493,4652.74
